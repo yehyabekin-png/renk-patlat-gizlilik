@@ -28,7 +28,6 @@ ol li,ul li{margin-bottom:6px}
 <li><b>Oyun bilgileri:</b> puanların, seviyen, istatistiklerin, coin ve kozmetiklerin, klan üyeliğin, arkadaş listen.</li>
 <li><b>Mesajlar:</b> genel sohbet ve klan sohbetine yazdıkların diğer oyunculara açıktır. Özel mesajlar uçtan uca şifrelenir; yalnızca sen ve karşındaki okuyabilir.</li>
 <li><b>Çevrimiçi durum</b> ve eşleşme bilgileri.</li>
-<li><b>Bildirim jetonu:</b> bildirimleri açarsan telefonuna özel bir cihaz kimliği.</li>
 <li><b>Şikayetler:</b> şikayet ettiğin oyuncu, sebep ve şikayet ettiğin mesaj.</li>
 </ul>
 
@@ -36,10 +35,10 @@ ol li,ul li{margin-bottom:6px}
 <p>Gerçek adını, e-postanı, telefon numaranı, konumunu, rehberini, fotoğraflarını ya da reklam kimliğini toplamayız. Oyunda reklam ve analiz aracı yoktur. Bilgilerini satmayız.</p>
 
 <h2>Bilgiler nerede tutulur?</h2>
-<p>Çevrimiçi özellikler için bilgiler, herkese açık bir MQTT sunucusu (EMQX, broker.emqx.io) üzerinden şifreli bağlantıyla (TLS) iletilir ve orada saklanır. Bildirim jetonu ayrıca Cloudflare Workers üzerinde çalışan bildirim aracımızda tutulur. Her kayıt senin cihazındaki anahtarla imzalanır. Bazı bilgiler telefonunda da saklanır. Yazı tipi Google Fonts'tan yüklenir; bu sırada Google cihazının IP adresini görebilir.</p>
+<p>Hesap kasan, profilin ve oyun ilerlemen, kaybolmamaları için Cloudflare üzerinde çalışan kendi sunucumuzda (Cloudflare Workers ve D1 veritabanı, AB/ABD) saklanır. Sohbet, eşleşme ve çevrimiçi durum gibi anlık bilgiler ise herkese açık bir MQTT sunucusu (EMQX, broker.emqx.io) üzerinden şifreli bağlantıyla (TLS) iletilir. Bildirim jetonu da Cloudflare'deki sunucumuzda tutulur. Her kayıt senin cihazındaki anahtarla imzalanır. Bazı bilgiler telefonunda da saklanır. Yazı tipi Google Fonts'tan yüklenir; bu sırada Google cihazının IP adresini görebilir.</p>
 
 <h2>Neden kullanıyoruz?</h2>
-<p>Yalnızca oyunu çalıştırmak için: giriş, sıralama, eşleşme, arkadaşlar, sohbet, bildirimler ve topluluk güvenliği (şikayet ve engelleme).</p>
+<p>Yalnızca oyunu çalıştırmak için: giriş, sıralama, eşleşme, arkadaşlar, sohbet ve topluluk güvenliği (şikayet ve engelleme).</p>
 
 <h2>Çocuklar</h2>
 <p>Oyun 13 yaşından küçükler için tasarlanmamıştır ve bilerek 13 yaş altından bilgi toplamayız.</p>
@@ -59,7 +58,7 @@ ol li,ul li{margin-bottom:6px}
 <li><b>Hesabımı sil</b>'e dokun, şifreni yaz ve onayla.</li>
 </ol>
 <p><b>Uygulamaya erişemiyorsan:</b> <a href="mailto:mybknstudio@gmail.com?subject=Renk%20Patlat%20hesap%20silme">mybknstudio@gmail.com</a> adresine “Hesap silme” konusuyla, oyuncu adını ve #etiketini yazarak e-posta gönder. Talebin 30 gün içinde yerine getirilir.</p>
-<p><b>Silinenler:</b> hesap kasan, oyuncu adın, profilin ve puanların, seviye/coin/kozmetik bilgilerin, arkadaş listen, sohbet mesajların, gönderdiğin özel mesajlar ve bildirim jetonun.</p>
+<p><b>Silinenler:</b> hesap kasan, oyuncu adın, profilin ve puanların, seviye/coin/kozmetik bilgilerin, arkadaş listen, sohbet mesajların ve gönderdiğin özel mesajlar.</p>
 <p><b>Saklananlar:</b> topluluk güvenliği için şikayet kayıtları en fazla 1 yıl saklanabilir; kurallar nedeniyle uzaklaştırılan hesapların kimlik numarası yasak listesinde kalır.</p>
 </div>
 
