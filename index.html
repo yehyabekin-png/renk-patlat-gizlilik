@@ -32,7 +32,11 @@ ol li,ul li{margin-bottom:6px}
 </ul>
 
 <h2>Toplamadıklarımız</h2>
-<p>Gerçek adını, e-postanı, telefon numaranı, konumunu, rehberini, fotoğraflarını ya da reklam kimliğini toplamayız. Oyunda reklam ve analiz aracı yoktur. Bilgilerini satmayız.</p>
+<p>Gerçek adını, e-postanı, telefon numaranı, konumunu, rehberini ya da fotoğraflarını toplamayız. Oyunda analiz aracı yoktur. Bilgilerini satmayız.</p>
+
+<h2>Reklamlar</h2>
+<p>Oyunun ekranın alt kısmında, Google AdMob tarafından sunulan bir reklam bandı bulunur. Reklamı Google gösterir; biz reklam verenlere hiçbir bilgini vermeyiz. Reklamı gösterebilmek için Google, cihazının <b>reklam kimliğini</b> (Advertising ID), IP adresini ve cihaz/uygulama bilgilerini kendi sistemine alır. Oyuncu adın, sohbetlerin, arkadaş listen ve oyun ilerlemen reklam sistemine <b>gönderilmez</b>.</p>
+<p>Reklam kimliğini telefonunun <i>Ayarlar &gt; Gizlilik &gt; Reklamlar</i> bölümünden sıfırlayabilir ya da kişiselleştirilmiş reklamları kapatabilirsin. Avrupa Birliği ve Birleşik Krallık'taysan oyun ilk açıldığında Google'ın izin ekranı çıkar ve seçimini orada yaparsın. Google'ın bu verileri nasıl kullandığını <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a> adresinde okuyabilirsin.</p>
 
 <h2>Bilgiler nerede tutulur?</h2>
 <p>Hesap kasan, profilin ve oyun ilerlemen, kaybolmamaları için Cloudflare üzerinde çalışan kendi sunucumuzda (Cloudflare Workers ve D1 veritabanı, AB/ABD) saklanır. Sohbet, eşleşme ve çevrimiçi durum gibi anlık bilgiler ise herkese açık bir MQTT sunucusu (EMQX, broker.emqx.io) üzerinden şifreli bağlantıyla (TLS) iletilir. Bildirim jetonu da Cloudflare'deki sunucumuzda tutulur. Her kayıt senin cihazındaki anahtarla imzalanır. Bazı bilgiler telefonunda da saklanır. Yazı tipi Google Fonts'tan yüklenir; bu sırada Google cihazının IP adresini görebilir.</p>
